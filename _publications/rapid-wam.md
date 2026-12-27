@@ -6,8 +6,8 @@ category: conferences
 figure: /images/publications/rapid-wam-interface.png
 figure_alt: "Figure 1. Comparison of the Fast-WAM and RAPID-WAM world–action interfaces."
 authors: >-
-  <strong>Xiaoheng Ma</strong><sup>*</sup>, Yichen Lai<sup>*</sup>, Jinhao Zhang<sup>*</sup>,
-  Hongrui Wang, Fan Zhang, Law Fu Chung, Biying Hu, Yuyao Liu, Can Yang<sup>†</sup>
+  <strong>Xiaoheng Ma</strong>, Yichen Lai, Jinhao Zhang,
+  Hongrui Wang, Fan Zhang, Law Fu Chung, Biying Hu, Yuyao Liu, Can Yang
 venue: ICLR 2027
 status: Poster
 paper_label: arXiv
