@@ -107,6 +107,51 @@
   }
 }
 
+.page__content .about {
+  max-width: 43em;
+  line-height: 1.52;
+
+  p { margin-bottom: .85em; }
+
+  h2 {
+    margin: 1.22em 0 .7em;
+    padding-bottom: .28em;
+    font-size: 1.18em;
+  }
+
+  a {
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  .feature { margin-bottom: .68em; }
+
+  .feature-title {
+    display: inline-block;
+    font-size: 1.01em;
+    font-weight: bold;
+    line-height: 1.36;
+    text-decoration: none;
+
+    &:hover, &:focus-visible { text-decoration: underline; }
+  }
+
+  small {
+    display: block;
+    margin-top: 3px;
+    font-size: .89em;
+    line-height: 1.46;
+  }
+
+  i::before { content: " · "; }
+  .all-publications { font-size: .9em; }
+
+  @media (max-width: 700px) {
+    i { display: block; }
+    i::before { content: none; }
+  }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
