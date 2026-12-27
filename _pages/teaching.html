@@ -3,10 +3,15 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+redirect_from:
+  - /teaching/2025-spring-teaching-1
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<p>Teaching Assistant at HKUST</p>
+<dl class="teaching-list">
+  {% assign courses = site.teaching | sort: "term_order" | reverse %}
+  {% for course in courses %}
+    <dt>{{ course.term | escape }}</dt>
+    <dd><strong>{{ course.code | escape }}</strong> · {{ course.title | escape }}</dd>
+  {% endfor %}
+</dl>

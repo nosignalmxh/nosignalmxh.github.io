@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Flow matching</title>
+  <style>
+    .source { color: #197493; }
+    @media (prefers-color-scheme: dark) {
+      .source { color: #80d5e6; }
+    }
+  </style>
+  <g class="source" fill="currentColor">
+    <path d="M9 15C30 15 34 33 55 33M9 33C30 33 34 12 55 12M9 49C30 49 34 45 55 45"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9" cy="15" r="4"/>
+    <circle cx="9" cy="33" r="4"/>
+    <circle cx="9" cy="49" r="4"/>
+  </g>
+  <g fill="#e79848">
+    <circle cx="55" cy="12" r="4"/>
+    <circle cx="55" cy="33" r="4"/>
+    <circle cx="55" cy="45" r="4"/>
+  </g>
+</svg>

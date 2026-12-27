@@ -27,6 +27,119 @@
   }
 }
 
+.publications {
+  > h2 {
+    margin-top: 1.3em;
+  }
+
+  hr {
+    margin: 0.5em 0;
+  }
+
+  .publication-row {
+    display: grid;
+    align-items: center;
+    gap: 1.25em;
+    margin: 1.3em 0 1.55em;
+
+    &.has-figure { grid-template-columns: 30% minmax(0, 1fr); }
+    &.has-icon { grid-template-columns: 70px minmax(0, 1fr); }
+
+    .archive__item-excerpt, .publication-details { margin-bottom: 0; }
+  }
+
+  .publication-figure {
+    display: block;
+    cursor: zoom-in;
+    background: #fff;
+    border-radius: 5px;
+    padding: 5px;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+  }
+
+  .publication-icon {
+    color-scheme: light;
+    html[data-theme="dark"] & { color-scheme: dark; }
+    justify-self: center;
+    width: 60px;
+    height: auto;
+  }
+
+  @media (max-width: 700px) {
+    .publication-row {
+      gap: .8em;
+
+      &.has-figure { grid-template-columns: minmax(0, 1fr); }
+      &.has-icon {
+        grid-template-columns: 42px minmax(0, 1fr);
+        align-items: start;
+      }
+    }
+
+    .publication-figure {
+      width: 100%;
+      max-width: 320px;
+      justify-self: center;
+    }
+
+    .publication-icon { width: 42px; }
+  }
+
+  .archive__item-title {
+    margin: 0 0 .26em;
+    font-size: 1.075em;
+    line-height: 1.32;
+    text-wrap: balance;
+
+    a {
+      text-decoration: none;
+
+      &:hover, &:focus-visible { text-decoration: underline; }
+    }
+  }
+
+  .publication-details {
+    margin-top: 0;
+    font-size: .9em;
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+
+  .publication-links {
+    display: inline-flex;
+    gap: .82em;
+    margin-left: .8em;
+    white-space: nowrap;
+
+    a {
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .archive__item-title { font-size: 1.1em; }
+    .publication-details { font-size: .94em; }
+
+    .publication-links {
+      display: flex;
+      gap: 1.1em;
+      margin: .22em 0 0;
+    }
+  }
+
+  .publication-notes {
+    margin-top: 2em;
+    font-size: 0.8em;
+  }
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;
@@ -240,6 +353,24 @@
         margin: 0 auto;
         width: span(7 of 12);
       }
+    }
+  }
+}
+
+.teaching-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1em 2em;
+
+  dt, dd { margin: 0; }
+  dt { font-weight: normal; }
+
+  @media (max-width: 600px) {
+    display: block;
+
+    dt {
+      margin: 1.25em 0 .2em;
+      font-size: .9em;
     }
   }
 }
